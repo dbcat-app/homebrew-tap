@@ -1,9 +1,9 @@
 cask "dbcat" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.14.1"
-  sha256 arm:   "2a073b64bb27f90f4e13f5dcbf6034972b6e1ea3d03dd0300845838d7169fdad",
-         intel: "bb75e04337c107ab72a37f3ae02ebc479300c85b96566de08cd1aa34dc6e5a7a"
+  version "0.15.0"
+  sha256 arm:   "5fcbd80ee055f9980ca6c9262f5b934a545b29a3affbe56f82425061d2746557",
+         intel: "14052510f865093fbe86bd0413380a3f95c0d11145fd3d12f2bf5cde5f0d6c8c"
 
   url "https://github.com/dbcat-app/dbcat/releases/download/v#{version}/DbCat-#{version}-#{arch}.dmg"
   name "DbCat"
