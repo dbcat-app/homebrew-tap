@@ -1,14 +1,14 @@
 cask "dbcat" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.15.0"
-  sha256 arm:   "5fcbd80ee055f9980ca6c9262f5b934a545b29a3affbe56f82425061d2746557",
-         intel: "14052510f865093fbe86bd0413380a3f95c0d11145fd3d12f2bf5cde5f0d6c8c"
+  version "0.15.1"
+  sha256 arm:   "d6c5c5d8d8c50f740982f6e391e6218ffff608b6fa3388dd5fedd07aeaf079b3",
+         intel: "4b29f2d7e82bacc8dcc8a47ec5c65e460113bbb94e48aed34bdfa218ec10fad4"
 
   url "https://github.com/dbcat-app/dbcat/releases/download/v#{version}/DbCat-#{version}-#{arch}.dmg"
   name "DbCat"
   desc "Native database client"
-  homepage "https://dbcat.forzens.com/"
+  homepage "https://dbcat.app/"
 
   livecheck do
     url "https://dbcat-app.github.io/dbcat/appcast.xml"

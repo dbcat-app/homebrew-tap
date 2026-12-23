@@ -1,6 +1,6 @@
 # Homebrew Tap for DbCat
 
-Official [Homebrew](https://brew.sh/) tap for **[DbCat](https://dbcat.forzens.com/)**, a native database client for macOS and Windows built with Rust.
+Official [Homebrew](https://brew.sh/) tap for **[DbCat](https://dbcat.app/)**, a native database client for macOS and Windows built with Rust.
 
 ## Installation
 
@@ -32,7 +32,7 @@ brew uninstall --cask --zap dbcat
 
 ## Links
 
-- **Website:** https://dbcat.forzens.com/
+- **Website:** https://dbcat.app/
 - **Releases:** https://github.com/dbcat-app/dbcat/releases
 - **Issues & Feedback:** https://github.com/dbcat-app/dbcat/issues
 
